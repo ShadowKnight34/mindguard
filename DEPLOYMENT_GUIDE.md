@@ -23,12 +23,12 @@
    npx supabase db push --project-ref pyfnqooldmqgwrklekjx
    ```
 4. **Authentication Redirect URLs** (Supabase Dashboard -> Authentication -> URL Configuration):
-   - Set **Site URL** to your production URL (e.g., `https://your-mindguard-app.vercel.app`) or `http://localhost:5173` for local dev.
+   - Set **Site URL** to `https://mindguard-app-lilac.vercel.app` (or `http://localhost:5173` for local dev).
    - Add **Redirect URLs**:
      - `http://localhost:5173/login`
      - `http://localhost:5173/reset-password`
-     - `https://your-mindguard-app.vercel.app/login`
-     - `https://your-mindguard-app.vercel.app/reset-password`
+     - `https://mindguard-app-lilac.vercel.app/login`
+     - `https://mindguard-app-lilac.vercel.app/reset-password`
 5. Keep **Confirm email** enabled in Authentication -> Providers -> Email.
 
 ## 2. Custom SMTP Configuration (Recommended for Production)

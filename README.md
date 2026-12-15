@@ -2,6 +2,9 @@
 
 MindGuard is a full-stack student wellbeing platform built with **React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Recharts, Supabase (Auth + PostgreSQL + RLS + Edge Functions)**, and **multilingual AI/NLP** (Groq `openai/gpt-oss-20b` + rule-based English & Bahasa Melayu fallback).
 
+- **GitHub Repository (Private):** https://github.com/ShadowKnight34/mindguard
+- **Vercel Production URL:** https://mindguard-app-lilac.vercel.app
+
 > **Disclaimer:** MindGuard is a personal wellbeing and early stress awareness tool. It does **not** diagnose mental illnesses, replace professional care, or provide emergency monitoring.
 
 ## Key Features

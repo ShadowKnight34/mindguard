@@ -18,4 +18,5 @@
   - `src/app/__tests__/regressionFixes.test.ts`: **5/5 passed**
 - **Playwright E2E (`pnpm exec playwright test`):** **4/4 passed** (0 failed).
 - **Vite Production Build (`pnpm build`):** **Passed** (0 chunk-size warnings).
-- **Total Automated Tests:** **53/53 passed**.
+- **Total Automated Tests:** **53/53 passed** (49 Vitest + 4 Playwright E2E).
+- **Production Deployment:** Deployed to Vercel (`https://mindguard-app-lilac.vercel.app`, protected by Vercel Authentication) and pushed to private GitHub (`https://github.com/ShadowKnight34/mindguard`).
