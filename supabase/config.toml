@@ -1,0 +1,5 @@
+project_id = "pyfnqooldmqgwrklekjx"
+
+[functions.make-server-ce76f329]
+verify_jwt = false
+entrypoint = "./functions/server/index.tsx"
